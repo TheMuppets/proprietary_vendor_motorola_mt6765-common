@@ -515,11 +515,7 @@ PRODUCT_PACKAGES += \
     thermal \
     thermal_manager \
     thermalloadalgod \
-    volte_imcb \
-    volte_imsm_93 \
     volte_md_status \
-    volte_stack \
-    volte_ua \
     wfca \
     wmt_launcher \
     wmt_loader \
