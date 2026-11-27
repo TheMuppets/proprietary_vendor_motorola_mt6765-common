@@ -243,15 +243,29 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/mt6765-common/proprietary/vendor/lib/egl/egl.cfg:$(TARGET_COPY_OUT_VENDOR)/lib/egl/egl.cfg
 
 PRODUCT_PACKAGES += \
+    libEGL_mtk \
+    libGLES_meow \
+    libGLESv1_CM_mtk \
+    libGLESv2_mtk \
+    libMEOW_data \
+    libMEOW_gift \
+    libMEOW_qt \
+    libMEOW_trace \
     android.hardware.graphics.mapper@4.0-impl-mediatek \
     gralloc.rogue \
+    libDefaultFpsActor \
+    libFrameRecord \
+    libIMGegl \
     libJpgEncPipe \
+    libNoFpsActor \
     libPVRMtkutils \
     libTEECommon \
     libbwc \
     libconnfem \
     libfile_op \
     libged \
+    libglslcompiler \
+    libgpu_aux \
     libgpud \
     libgralloc_extra \
     libgralloc_metadata \
@@ -272,6 +286,7 @@ PRODUCT_PACKAGES += \
     libpixelflinger \
     libsrv_um \
     libudf \
+    libusc \
     libvcodec_oal \
     libvcodec_utility \
     libvcodecdrv_header_stub \
@@ -279,6 +294,12 @@ PRODUCT_PACKAGES += \
     libdpframework \
     libmtk_drvb \
     libpq_prot \
+    vendor.mediatek.hardware.mms@1.0 \
+    vendor.mediatek.hardware.mms@1.1 \
+    vendor.mediatek.hardware.mms@1.2 \
+    vendor.mediatek.hardware.mms@1.3 \
+    vendor.mediatek.hardware.mms@1.4 \
+    vendor.mediatek.hardware.mms@1.5 \
     vendor.mediatek.hardware.pq@2.0 \
     AVCSecureVdecCA \
     libHEVCdec_sa.ca7.android \
@@ -343,14 +364,6 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.audio@6.1 \
     vendor.mediatek.hardware.audio@7.1 \
     com.fingerprints.extension@1.0 \
-    libEGL_mtk \
-    libGLES_meow \
-    libGLESv1_CM_mtk \
-    libGLESv2_mtk \
-    libMEOW_data \
-    libMEOW_gift \
-    libMEOW_qt \
-    libMEOW_trace \
     android.hardware.gnss-impl-mediatek \
     android.hardware.gnss@2.1-impl-mediatek \
     fingerprint.goodix.default \
@@ -363,12 +376,8 @@ PRODUCT_PACKAGES += \
     vulkan.mt6765 \
     lbs_hidl_service-impl \
     libDR \
-    libDefaultFpsActor \
-    libFrameRecord \
-    libIMGegl \
     libMcClient \
     libMcRegistry \
-    libNoFpsActor \
     libOpenCL \
     libPVROCL \
     libPVRScopeServices \
@@ -386,9 +395,7 @@ PRODUCT_PACKAGES += \
     libforkexecwrap \
     libgf_ca \
     libgf_hal \
-    libglslcompiler \
     libgoodixhwfingerprint \
-    libgpu_aux \
     libhydra \
     libifcutils_mtk \
     libmipc \
@@ -424,7 +431,6 @@ PRODUCT_PACKAGES += \
     libtrm \
     libufwriter \
     liburee_meta_drmkeyinstall \
-    libusc \
     libutinterface_custom_md \
     libutinterface_md \
     libvia-ril \
@@ -438,12 +444,6 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.composer_ext@1.0 \
     vendor.mediatek.hardware.mmagent@1.0 \
     vendor.mediatek.hardware.mmagent@1.1 \
-    vendor.mediatek.hardware.mms@1.0 \
-    vendor.mediatek.hardware.mms@1.1 \
-    vendor.mediatek.hardware.mms@1.2 \
-    vendor.mediatek.hardware.mms@1.3 \
-    vendor.mediatek.hardware.mms@1.4 \
-    vendor.mediatek.hardware.mms@1.5 \
     vendor.mediatek.hardware.mms@1.6 \
     vendor.mediatek.hardware.pq@2.1 \
     vendor.mediatek.hardware.pq@2.10 \
